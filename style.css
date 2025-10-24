@@ -1,0 +1,148 @@
+/* ---------- GENERAL PAGE ---------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* ---------- BASE CARD STYLE ---------- */
+.card {
+  width: 360px;
+  height: 210px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  padding: 20px;
+  box-sizing: border-box;
+  color: #fff;
+  background: linear-gradient(145deg, #0a1d3a, #1e3a5f);
+  position: relative;
+}
+
+/* ---------- FRONT CARD ---------- */
+.front {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.bank-name {
+  text-align: right;
+  font-size: 1.1em;
+  margin-bottom: 10px;
+}
+
+.chip {
+  width: 55px;
+  height: auto;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.card-number {
+  font-size: 1.2em;
+  letter-spacing: 3px;
+  margin-bottom: 8px;
+}
+
+.valid-section {
+  display: flex;
+  gap: 40px;
+  font-size: 0.75em;
+  margin-bottom: 10px;
+}
+
+.label {
+  color: #ccc;
+  font-size: 0.65em;
+}
+
+.value {
+  font-weight: bold;
+  font-size: 0.85em;
+}
+
+.cardholder {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-weight: bold;
+  font-size: 0.9em;
+  letter-spacing: 1px;
+}
+
+/* ---------- BACK CARD ---------- */
+.back {
+  color: #fff;
+}
+
+/* Magnetic strip */
+.black-strip {
+  background: #000;
+  height: 40px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+/* Signature section */
+.signature-box {
+  margin-top: 10px;
+}
+
+.sig-label {
+  font-size: 0.65em;
+  color: #ccc;
+  margin-bottom: 3px;
+}
+
+.sig-strip {
+  background: linear-gradient(90deg, #cfd3d8 0%, #e4e6eb 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 30px;
+  padding: 3px 8px;
+  border-radius: 3px;
+  box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.2);
+}
+
+.sign-area {
+  flex: 1;
+  height: 20px;
+  background: repeating-linear-gradient(
+    90deg,
+    #ffffff,
+    #ffffff 8px,
+    #f4f4f4 8px,
+    #f4f4f4 10px
+  );
+  margin-right: 8px;
+  border: 1px solid #aaa;
+  border-radius: 2px;
+}
+
+.cvv {
+  background: #fff;
+  color: #000;
+  font-weight: bold;
+  font-size: 0.8em;
+  padding: 2px 5px;
+  border-radius: 3px;
+  border: 1px solid #aaa;
+}
+
+/* Info text */
+.info {
+  font-size: 0.7em;
+  color: #ccc;
+  margin-top: 12px;
+  line-height: 1.3em;
+}
